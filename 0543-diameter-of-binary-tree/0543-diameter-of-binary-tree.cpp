@@ -11,26 +11,18 @@
  */
 class Solution {
 public:
-    // dia, height
-    pair<int, int> dfs(TreeNode* root) {
-        if (!root) {
-            return {0, 0};
-        }
+    int ans = 0;
+    int dfs(TreeNode* root) {
+        if (!root) return 0;
 
-        pair<int, int> left = dfs(root->left);
-        pair<int, int> right = dfs(root->right);
+        int left = dfs(root->left);
+        int right = dfs(root->right);
 
-        int a = left.first;
-        int b = right.first;
-        int c = left.second + right.second;
-
-        pair<int, int> ans;
-        ans.first = max(c, max(a, b));
-        ans.second = max(left.second, right.second) + 1;
-
-        return ans;
+        ans = max(ans, left+right);
+        return 1 + max(left, right);
     }
     int diameterOfBinaryTree(TreeNode* root) {
-        return dfs(root).first;
+        dfs(root);
+        return ans;
     }
 };
