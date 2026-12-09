@@ -11,26 +11,21 @@ public:
         }
 
         for (int i = 0; i <= n - m; i++) {
-            string temp = s.substr(i, m);
             bool matched = true;
 
             for (int j = 0; j < m; j++) {
 
-                if (temp[j] == sub[j])
+                if (s[i+j] == sub[j])
                     continue;
 
-                if (mp.find(sub[j]) != mp.end() &&
-                    mp[sub[j]].count(temp[j]))
-                    continue;
-
-                matched = false;
-                break;
+                if (!mp.count(sub[j]) || !mp[sub[j]].count(s[i + j])) {
+                    matched = false;
+                    break;
+                }
             }
-
             if (matched)
                 return true;
         }
-
         return false;
     }
 };
