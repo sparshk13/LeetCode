@@ -11,20 +11,26 @@
  */
 class Solution {
 public:
-    void preorder(TreeNode* node, vector<TreeNode*>& nodes) {
-        if (!node) return;
-        nodes.push_back(node);
-        preorder(node->left, nodes);
-        preorder(node->right, nodes);
-    }
-
     void flatten(TreeNode* root) {
-        if (!root) return;
-        vector<TreeNode*> nodes;
-        preorder(root, nodes);
-        for (int i = 0; i < nodes.size() - 1; i++) {
-            nodes[i]->left = nullptr;
-            nodes[i]->right = nodes[i + 1];
+        TreeNode* curr = root;
+
+        while (curr) {
+            if (curr->left == NULL) {
+                curr = curr->right;
+            }
+            else {
+                // find ip 
+                TreeNode* ip = curr->left;
+                while (ip->right != NULL) {
+                    ip = ip->right;
+                }
+                ip->right = curr->right;
+
+                curr->right = curr->left;
+                curr->left = NULL;
+                
+                curr = curr->right;
+            }
         }
     }
 };
