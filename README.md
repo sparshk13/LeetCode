@@ -207,6 +207,7 @@
 | [0070-climbing-stairs](https://github.com/sparshk13/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/sparshk13/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/sparshk13/LeetCode/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/sparshk13/LeetCode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/sparshk13/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sparshk13/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/sparshk13/LeetCode/tree/master/0836-rectangle-overlap) |
@@ -492,4 +493,8 @@
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sparshk13/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sparshk13/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
