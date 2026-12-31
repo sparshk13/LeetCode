@@ -538,4 +538,8 @@
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/sparshk13/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/sparshk13/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
